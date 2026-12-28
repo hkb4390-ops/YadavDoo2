@@ -1,0 +1,6 @@
+{
+  "name": "AppX All",
+  "description": "AppX All - Access 2,434+ coaching apps, batches, lectures, PDFs, DPPs & notes from one portal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
